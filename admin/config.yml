@@ -1,0 +1,31 @@
+backend:
+  name: github
+  repo: YOUR-GITHUB-USERNAME/foundhery-website
+  branch: main
+  base_url: https://YOUR-NETLIFY-SITE.netlify.app
+  auth_endpoint: auth
+media_folder: "assets/uploads"
+public_folder: "/assets/uploads"
+site_url: https://YOUR-NETLIFY-SITE.netlify.app
+display_url: https://YOUR-NETLIFY-SITE.netlify.app
+collections:
+  - name: "site-content"
+    label: "Website content"
+    files:
+      - name: "home"
+        label: "Homepage text"
+        file: "content/home.yml"
+        fields:
+          - { label: "Hero strapline", name: "strapline", widget: "string" }
+          - { label: "Hero intro", name: "intro", widget: "text" }
+          - { label: "Community heading", name: "community_heading", widget: "string" }
+          - { label: "Community description", name: "community_description", widget: "text" }
+          - { label: "Coaching heading", name: "coaching_heading", widget: "string" }
+          - { label: "Coaching description", name: "coaching_description", widget: "text" }
+      - name: "membership"
+        label: "Membership tiers"
+        file: "content/membership.yml"
+        fields:
+          - { label: "Starting & Growing description", name: "starting_growing", widget: "text" }
+          - { label: "Expanding & Scaling description", name: "expanding_scaling", widget: "text" }
+          - { label: "Ready to Soar description", name: "ready_to_soar", widget: "text" }

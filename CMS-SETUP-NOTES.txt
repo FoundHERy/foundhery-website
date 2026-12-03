@@ -1,0 +1,1 @@
+CMS starter added. IMPORTANT: this CMS config is a foundation only. Replace YOUR-GITHUB-USERNAME and YOUR-NETLIFY-SITE placeholders. GitHub OAuth authentication must be configured before admin publishing works. Content files are not yet wired into the existing HTML automatically; do not deploy expecting edits to render until integration is completed.
